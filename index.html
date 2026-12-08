@@ -251,11 +251,74 @@
 
     /* Gallery frame cards */
     .stamp-card {
+      position: relative;
+      isolation: isolate;
       background: linear-gradient(155deg, rgba(22, 56, 63, 0.86), rgba(8, 28, 33, 0.96));
       border: 1px solid rgba(224, 163, 147, 0.32);
       box-shadow: 0 18px 42px -14px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(242, 201, 190, 0.14);
       transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
       cursor: pointer;
+      animation: galleryCardArrival 0.7s ease both;
+    }
+
+    .stamp-card::before {
+      content: "";
+      position: absolute;
+      z-index: 2;
+      inset: 5px;
+      border: 1px solid rgba(242, 201, 190, 0.3);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .stamp-card::after {
+      content: "";
+      position: absolute;
+      z-index: 3;
+      top: 10px;
+      right: 10px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #F2C9BE;
+      box-shadow: 0 0 12px rgba(242, 201, 190, 0.8);
+      pointer-events: none;
+      animation: galleryTwinkle 2.4s ease-in-out infinite;
+    }
+
+    .stamp-card:nth-child(2) { animation-delay: 70ms; }
+    .stamp-card:nth-child(3) { animation-delay: 140ms; }
+    .stamp-card:nth-child(4) { animation-delay: 210ms; }
+    .stamp-card:nth-child(5) { animation-delay: 280ms; }
+    .stamp-card:nth-child(6) { animation-delay: 350ms; }
+
+    .gallery-frame {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(224, 163, 147, 0.28);
+      border-radius: 12px;
+      background: rgba(5, 26, 30, 0.7);
+      box-shadow: inset 0 0 22px rgba(40, 194, 184, 0.08);
+    }
+
+    .gallery-frame img {
+      display: block;
+      transition: transform 0.7s cubic-bezier(0.2, 0.75, 0.25, 1), filter 0.5s ease;
+    }
+
+    .stamp-card:hover .gallery-frame img {
+      transform: scale(1.045);
+      filter: saturate(1.08);
+    }
+
+    @keyframes galleryCardArrival {
+      from { opacity: 0; filter: blur(4px); }
+      to { opacity: 1; filter: blur(0); }
+    }
+
+    @keyframes galleryTwinkle {
+      0%, 100% { opacity: 0.55; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.2); }
     }
 
     .stamp-card:hover {
@@ -430,13 +493,21 @@
       .stamp-card {
         min-width: 0;
         margin: 0 !important;
-        padding: 6px;
+        padding: 7px;
         transform: none !important;
+        border-radius: 18px;
+      }
+
+      .stamp-card::before {
+        inset: 5px;
         border-radius: 12px;
       }
 
-      .stamp-card > div:first-child {
-        border-radius: 8px;
+      .stamp-card::after {
+        top: 10px;
+        right: 10px;
+        width: 7px;
+        height: 7px;
       }
 
       .stamp-card img,
@@ -456,32 +527,13 @@
         letter-spacing: 0.08em;
       }
 
-      .gallery-photo-placeholder span:last-child,
-      .stamp-card .gallery-wish {
+      .gallery-photo-placeholder span:last-child {
         display: none;
-      }
-
-      .stamp-card .gallery-meta {
-        padding: 7px 2px 2px;
-      }
-
-      .stamp-card .gallery-title {
-        display: -webkit-box;
-        overflow: hidden;
-        -webkit-box-orient: vertical;
-        -webkit-line-clamp: 2;
-        font-size: 9px;
-        line-height: 1.35;
-        letter-spacing: 0.08em;
       }
 
       #chapter-gallery {
         padding-top: 40px;
         padding-bottom: 40px;
-      }
-
-      #chapter-gallery > div:first-child {
-        margin-bottom: 20px;
       }
 
       #terrace-sky {
@@ -769,17 +821,7 @@
     <!-- ========================================================================
          CHAPTER I: VISUAL GALLERY WITH BIRTHDAY WISHES
          ======================================================================== -->
-    <section id="chapter-gallery" class="reveal-section max-w-6xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
-      <div class="text-center mb-12">
-        <span class="font-mono text-xs tracking-[0.22em] uppercase text-rose-light">Chapter I // Frames &amp; Wishes</span>
-        <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2.5">
-          21 Years, <span class="italic rose-gold-shimmer">Framed</span>
-        </h2>
-        <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 max-w-xl mx-auto mt-2">
-          A few moments, each with a wish attached. Tap any frame to open it.
-        </p>
-      </div>
-
+    <section id="chapter-gallery" aria-label="Photo gallery" class="reveal-section max-w-6xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
       <div id="gallery-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-6"></div>
     </section>
 
@@ -852,7 +894,7 @@
           The Imposter's Boarding Pass
         </h2>
         <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 mt-2">
-          "Anyways we'll meet any day, sooner or later" — even if Atif is the only imposter on the Aakash gang trip.
+          "Anyways we'll meet any day, sooner or later" — even if Atif is the only imposter on the gang trip.
         </p>
         <p class="text-xs sm:text-sm text-moonlight/65 mt-2">
           Tap each clause below to officially stamp and validate your birthday vouchers.
@@ -878,7 +920,7 @@
           </div>
           <div>
             <span class="text-moonlight/55 block text-[10px]">CREW</span>
-            <span class="text-parchment">AAKASH GANG + 1 IMPOSTER</span>
+            <span class="text-parchment">LULU</span>
           </div>
           <div>
             <span class="text-moonlight/55 block text-[10px]">DIETARY RULE</span>
@@ -978,20 +1020,20 @@
             Looking back at how everything clicked so effortlessly, it's honestly wild how natural it has always felt. Being <span class="text-parchment font-medium">"same soul living in different bodies"</span>—from late-night study sessions and mutton biryani cravings to hospital posting updates and reminding each other to drink water—you genuinely became <span class="text-parchment font-medium">one of the rarest friends I've ever had</span>.
           </p>
           <p>
-            What I appreciate most about you isn't just the effortless humor or the <span class="italic text-starlight">"Vibe mukyam bigulu"</span> energy—it's how deeply you care about the people around you, how dedicated you are to becoming an incredible doctor even on the most exhausting days, and how completely genuine and free of sarcasm you always are.
+            What I appreciate most about you isn't just the effortless humor or the <span class="italic text-starlight">"Vibe mukyam bigulu"</span> energy—it's how deeply you care about the people around you, how dedicated you are to becoming an incredible doctor even on the most exhausting days, and how completely genuine you always are.
           </p>
           <p>
             As you turn 21 today—officially maintaining your 8-month seniority flex—I hope this year brings you peaceful nights where the sky is full of stars, pediatric wards that actually let you sleep early, unlimited pot kulfi, zero beetroot anywhere near your plate, and everything you've been quietly working toward.
           </p>
           <p>
-            No rush, no pressure—whether it's a random coffee run, the Aakash gang trip, or shooting that travel montage, we'll cross paths sooner or later. Until then, keep shining, Doctor Ji.
+            No rush, no pressure—whether it's a random coffee run, the gang trip, or shooting that travel montage, we'll cross paths sooner or later. Until then, keep shining, Doctor Ji.
           </p>
         </div>
 
         <div class="mt-8 pt-6 border-t border-rose/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p class="font-serif italic text-xl text-parchment">Always rooting for you,</p>
-            <p class="font-mono text-xs text-starlight mt-0.5">— Atif (your favorite imposter twin)</p>
+            <p class="font-mono text-xs text-starlight mt-0.5">— Atif</p>
           </div>
           <div class="font-mono text-[11px] text-rose-light/80">
             <span class="inline-flex items-center gap-2">
@@ -1064,7 +1106,6 @@
         v2.1 // SRAVYA.ARCHIVE • TEAL &amp; ROSE GOLD • 09.12.2026
       </button>
       <p class="font-mono text-[10px] text-moonlight/35">
-        Tip: Tap version tag 5x (or press Shift+E) to open the Memory Curator Drawer
       </p>
     </div>
   </footer>
@@ -1093,8 +1134,6 @@
     <figure class="max-w-2xl w-full text-center">
       <img id="lb-img" src="" alt="" class="mx-auto max-h-[68vh] w-auto max-w-full rounded-2xl border border-rose/30 shadow-2xl object-contain" />
       <figcaption class="mt-5">
-        <span id="lb-title" class="font-mono text-[11px] uppercase tracking-[0.2em] text-starlight"></span>
-        <p id="lb-wish" class="font-serif italic text-xl sm:text-2xl text-parchment mt-2 leading-relaxed"></p>
         <span id="lb-count" class="font-mono text-[11px] text-moonlight/55 mt-3 block"></span>
       </figcaption>
     </figure>
@@ -1539,30 +1578,22 @@
     document.querySelectorAll(".reveal-section").forEach((sec) => observer.observe(sec));
 
     // ========================================================================
-    // 9. VISUAL GALLERY WITH BIRTHDAY WISHES
+    // 9. DECORATIVE PHOTO GALLERY
     //    Keep your photos next to index.html and edit the list below
-    //    (src, title, wish). Add or remove entries freely.
+    //    (src, alt). Add or remove entries freely.
     // ========================================================================
     const GALLERY = [
-      { src: "1.jpeg", title: "Frame 01 // The Dora Bob Era",
-        wish: "May every haircut decision of yours turn out iconic, exactly like this one." },
-      { src: "2.jpeg", title: "Frame 02 // Dandeli",
-        wish: "Here's to more trips, fewer knee injuries, and zero reasons for Valli to snitch." },
-      { src: "3.jpeg", title: "Frame 03 // Fuel",
-        wish: "Unlimited mutton biryani and a pot kulfi that is entirely, unapologetically yours." },
-      { src: "4.jpeg", title: "Frame 04 // White Coat",
-        wish: "May your postings be short, your patients kind, and your sleep long." },
-      { src: "5.jpeg", title: "Frame 05 // Under the Moon",
-        wish: "May your sky always be full of stars, and may you never feel alone under it." },
-      { src: "6.jpeg", title: "Frame 06 // 21st Orbit",
-        wish: "Happy 21st, Sravya. Rooting for you today and always." }
+      { src: "1.jpeg", alt: "The Dora Bob era" },
+      { src: "2.jpeg", alt: "Dandeli" },
+      { src: "3.jpeg", alt: "Fuel" },
+      { src: "4.jpeg", alt: "White Coat" },
+      { src: "5.jpeg", alt: "Under the Moon" },
+      { src: "6.jpeg", alt: "21st Orbit" }
     ];
 
     const galleryGrid = document.getElementById("gallery-grid");
     const lightbox = document.getElementById("gallery-lightbox");
     const lbImg = document.getElementById("lb-img");
-    const lbTitle = document.getElementById("lb-title");
-    const lbWish = document.getElementById("lb-wish");
     const lbCount = document.getElementById("lb-count");
     let lbIndex = 0;
 
@@ -1577,13 +1608,13 @@
         card.className = `stamp-card break-inside-avoid mb-6 w-full text-left rounded-2xl p-3 block ${tilts[idx % tilts.length]}`;
 
         const frame = document.createElement("div");
-        frame.className = "rounded-xl overflow-hidden bg-obsidian/70 border border-rose/20";
+        frame.className = "gallery-frame";
 
         const img = document.createElement("img");
         img.src = item.src;
-        img.alt = item.title;
+        img.alt = item.alt;
         img.loading = "lazy";
-        img.className = "w-full h-auto block transition-transform duration-700 hover:scale-[1.03]";
+        img.className = "w-full h-auto";
         img.addEventListener("error", () => {
           const ph = document.createElement("div");
           ph.className = "gallery-photo-placeholder aspect-[4/5] flex flex-col items-center justify-center text-center px-4";
@@ -1593,14 +1624,7 @@
         });
         frame.appendChild(img);
 
-        const meta = document.createElement("div");
-        meta.className = "gallery-meta pt-3 px-1 pb-1";
-        meta.innerHTML = `
-          <span class="gallery-title font-mono text-[10px] tracking-[0.18em] uppercase text-starlight">${item.title}</span>
-          <p class="gallery-wish font-serif italic text-lg text-parchment/95 leading-snug mt-1.5">${item.wish}</p>`;
-
         card.appendChild(frame);
-        card.appendChild(meta);
         card.addEventListener("click", () => openLightbox(idx));
         galleryGrid.appendChild(card);
       });
@@ -1610,9 +1634,7 @@
       lbIndex = (i + GALLERY.length) % GALLERY.length;
       const item = GALLERY[lbIndex];
       lbImg.src = item.src;
-      lbImg.alt = item.title;
-      lbTitle.textContent = item.title;
-      lbWish.textContent = item.wish;
+      lbImg.alt = item.alt;
       lbCount.textContent = `${lbIndex + 1} / ${GALLERY.length}`;
     }
 
