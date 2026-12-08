@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>09.12 // Nocturne &amp; Rose Gold — For Sravya</title>
+  <meta name="description" content="A nocturnal archive of framed moments, birthday wishes, starlit terrace skies, and 21st birthday wishes for Sravya — December 9." />
+
+  <!-- Warm editorial type with reliable system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#051A1E',
+            midnight: '#09282E',
+            twilight: '#0E3840',
+            parchment: '#F4F7F7',
+            moonlight: '#B5CED1',
+            rose: '#E0A393',
+            'rose-light': '#F2C9BE',
+            starlight: '#28C2B8',
+            sage: '#4FD1C5',
+          },
+          fontFamily: {
+            serif: ['"Lora"', 'Georgia', 'Cambria', 'serif'],
+            sans: ['"Source Sans 3"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: #051A1E;
+      --bg-midnight: #09282E;
+      --bg-twilight: #0E3840;
+      --text-parchment: #F4F7F7;
+      --text-moonlight: #B5CED1;
+      --accent-rose: #E0A393;
+      --accent-rose-light: #F2C9BE;
+      --accent-turquoise: #28C2B8;
+      --accent-aqua: #4FD1C5;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background: radial-gradient(circle at 20% 10%, #0B333B 0%, var(--bg-obsidian) 65%);
+      background-color: var(--bg-obsidian);
+      color: var(--text-parchment);
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: rgba(40, 194, 184, 0.32);
+      color: #F4F7F7;
+    }
+
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    .nocturne-card {
+      background: linear-gradient(150deg, rgba(14, 56, 64, 0.82), rgba(5, 26, 30, 0.94));
+      border: 1px solid rgba(224, 163, 147, 0.22);
+      box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.72), inset 0 1px 0 0 rgba(242, 201, 190, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .nocturne-card:hover {
+      border-color: rgba(40, 194, 184, 0.38);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.85), 0 0 28px rgba(40, 194, 184, 0.08);
+    }
+
+    .rose-gold-gradient {
+      background: linear-gradient(135deg, #F5D5CC 0%, #E0A393 52%, #C98574 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes stampSlam {
+      0% { opacity: 0; transform: scale(2.1) rotate(-18deg); }
+      65% { opacity: 1; transform: scale(0.92) rotate(-6deg); }
+      100% { opacity: 1; transform: scale(1) rotate(-8deg); }
+    }
+
+    .stamp-applied {
+      animation: stampSlam 0.42s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+
+    .moon-orb {
+      background: radial-gradient(circle at 35% 35%, #FFFDFB 0%, #F7EAE6 40%, #E0B8AC 76%, #A67B6E 100%);
+      box-shadow:
+        0 0 40px rgba(242, 201, 190, 0.35),
+        0 0 90px rgba(40, 194, 184, 0.22),
+        inset -12px -12px 24px rgba(5, 26, 30, 0.35);
+      transition: box-shadow 0.8s ease, transform 0.8s ease;
+    }
+
+    .moon-orb.awakened {
+      box-shadow:
+        0 0 55px rgba(242, 201, 190, 0.5),
+        0 0 120px rgba(40, 194, 184, 0.32),
+        0 0 180px rgba(224, 163, 147, 0.24),
+        inset -10px -10px 20px rgba(5, 26, 30, 0.25);
+    }
+
+    .candle-flame {
+      transform-origin: bottom center;
+      transform-box: fill-box;
+      animation: candleFlicker 1.35s infinite ease-in-out;
+    }
+
+    #candle-flame-inner {
+      animation: candleCore 0.92s infinite ease-in-out alternate;
+    }
+
+    #flame-halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flameGlow 2.4s infinite ease-in-out;
+    }
+
+    #birthday-candle-svg {
+      filter: drop-shadow(0 0 12px rgba(224, 163, 147, 0.16));
+    }
+
+    #candle-smoke {
+      opacity: 0;
+      fill: none;
+      stroke: rgba(181, 206, 209, 0.7);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-dasharray: 24;
+      stroke-dashoffset: 24;
+    }
+
+    #birthday-candle-svg.is-out .candle-flame {
+      animation: candleSnuff 0.48s cubic-bezier(0.4, 0, 1, 1) forwards;
+    }
+
+    #birthday-candle-svg.is-out #flame-halo {
+      animation: flameFade 0.55s ease-out forwards;
+    }
+
+    #birthday-candle-svg.is-out #candle-smoke {
+      animation: smokeRise 1.35s ease-out 0.12s forwards;
+    }
+
+    #wish-celebration.is-revealed {
+      animation: wishReveal 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    #birthday-candle-svg:not(.is-out) #candle-flame {
+      animation: candleIgnite 0.55s cubic-bezier(0.16, 1, 0.3, 1) both, candleFlicker 1.35s 0.55s infinite ease-in-out;
+    }
+
+    @keyframes candleFlicker {
+      0%, 100% { transform: translate(0, 0) rotate(-2deg) scale(1, 1); }
+      22% { transform: translate(0.5px, -0.5px) rotate(3deg) scale(0.94, 1.06); }
+      48% { transform: translate(-0.4px, 0) rotate(-3deg) scale(1.05, 0.96); }
+      72% { transform: translate(0.3px, -0.3px) rotate(1.5deg) scale(0.97, 1.04); }
+    }
+
+    @keyframes candleCore {
+      from { transform: scale(0.88, 1.08) translateY(0); opacity: 0.82; }
+      to { transform: scale(1.08, 0.92) translateY(-0.5px); opacity: 1; }
+    }
+
+    @keyframes flameGlow {
+      0%, 100% { opacity: 0.48; transform: scale(0.92); }
+      50% { opacity: 0.9; transform: scale(1.08); }
+    }
+
+    @keyframes candleIgnite {
+      0% { opacity: 0; transform: scale(0.25, 0.4) translateY(5px); }
+      65% { opacity: 1; transform: scale(1.15, 1.1) translateY(-1px); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes candleSnuff {
+      0% { opacity: 1; transform: scale(1); }
+      35% { opacity: 1; transform: translate(2px, -1px) scale(0.72, 1.18) rotate(12deg); }
+      100% { opacity: 0; transform: translate(-2px, -9px) scale(0.18, 1.3) rotate(-10deg); }
+    }
+
+    @keyframes flameFade {
+      to { opacity: 0; transform: scale(1.35); }
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0; stroke-dashoffset: 24; transform: translateY(4px); }
+      25% { opacity: 0.7; }
+      100% { opacity: 0; stroke-dashoffset: 0; transform: translateY(-9px); }
+    }
+
+    @keyframes wishReveal {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .ticket-perforation {
+      background-image: radial-gradient(circle at 0 50%, #051A1E 10px, transparent 11px),
+                        radial-gradient(circle at 100% 50%, #051A1E 10px, transparent 11px);
+    }
+
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.2, 0.75, 0.25, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .rose-gold-shimmer {
+      background: linear-gradient(120deg, #E0A393 0%, #F7DDD5 38%, #D48B79 68%, #F2C9BE 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: roseShimmer 7s ease-in-out infinite;
+    }
+
+    @keyframes roseShimmer {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    /* Gallery frame cards */
+    .stamp-card {
+      background: linear-gradient(155deg, rgba(22, 56, 63, 0.86), rgba(8, 28, 33, 0.96));
+      border: 1px solid rgba(224, 163, 147, 0.32);
+      box-shadow: 0 18px 42px -14px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(242, 201, 190, 0.14);
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+
+    .stamp-card:hover {
+      transform: translateY(-5px) rotate(0deg) !important;
+      border-color: rgba(242, 201, 190, 0.62);
+      box-shadow: 0 24px 52px -12px rgba(0, 0, 0, 0.88), 0 0 24px rgba(224, 163, 147, 0.16);
+    }
+
+    button {
+      transition: transform 0.18s ease, filter 0.22s ease;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    #gallery-lightbox.is-opening {
+      animation: lightboxReveal 0.3s ease-out both;
+    }
+
+    #curator-modal > div {
+      animation: wishReveal 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    @keyframes lightboxReveal {
+      from { opacity: 0; backdrop-filter: blur(0); }
+      to { opacity: 1; backdrop-filter: blur(8px); }
+    }
+
+    .star-core.star-lit {
+      animation: starSpark 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes starSpark {
+      0% { transform: scale(0.35); filter: brightness(1); }
+      55% { transform: scale(1.8); filter: brightness(1.7); }
+      100% { transform: scale(1.25); filter: brightness(1); }
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #051A1E; }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(224, 163, 147, 0.24);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(40, 194, 184, 0.5); }
+
+    /* Mobile-first refinements */
+    html {
+      background: var(--bg-obsidian);
+    }
+
+    body {
+      min-width: 320px;
+      text-rendering: optimizeLegibility;
+    }
+
+    button,
+    a,
+    input,
+    textarea {
+      touch-action: manipulation;
+    }
+
+    #top-nav {
+      padding-top: env(safe-area-inset-top);
+    }
+
+    #top-nav .nocturne-card {
+      min-height: 48px;
+    }
+
+    #threshold {
+      min-height: 100svh;
+    }
+
+    .stamp-card,
+    .nocturne-card {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    @media (max-width: 640px) {
+      #top-nav > div {
+        padding-top: 8px;
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      #top-nav .nocturne-card {
+        min-height: 44px;
+        padding: 6px 8px;
+        border-radius: 16px;
+      }
+
+      #top-nav a span:last-child {
+        max-width: 118px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      #hydration-trigger {
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        justify-content: center;
+      }
+
+      #hydration-trigger span:last-child {
+        display: none;
+      }
+
+      #sound-toggle {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+      }
+
+      #threshold {
+        min-height: 100svh;
+        padding: 84px 16px 48px;
+      }
+
+      #threshold h1 {
+        font-size: clamp(2.55rem, 13vw, 3.5rem);
+        line-height: 0.98;
+        max-width: 11ch;
+        margin-bottom: 18px;
+      }
+
+      #threshold > div > div:first-child {
+        max-width: calc(100vw - 32px);
+        margin-bottom: 22px;
+        text-align: center;
+      }
+
+      #tune-frequency-btn {
+        width: 168px;
+        height: 168px;
+        margin-bottom: 24px;
+      }
+
+      #threshold-moon {
+        width: 112px;
+        height: 112px;
+      }
+
+      #enter-archive-btn {
+        width: 100%;
+        min-height: 52px;
+        justify-content: space-between;
+        padding: 12px 18px;
+        text-align: left;
+      }
+
+      .reveal-section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+      }
+
+      .reveal-section h2 {
+        line-height: 1.05;
+      }
+
+      #gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        padding: 0 2px;
+      }
+
+      .stamp-card {
+        min-width: 0;
+        margin: 0 !important;
+        padding: 6px;
+        transform: none !important;
+        border-radius: 12px;
+      }
+
+      .stamp-card > div:first-child {
+        border-radius: 8px;
+      }
+
+      .stamp-card img,
+      .stamp-card .gallery-photo-placeholder {
+        display: flex;
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+      }
+
+      .stamp-card .gallery-photo-placeholder {
+        padding: 4px;
+      }
+
+      .gallery-photo-placeholder span:first-child {
+        font-size: 8px;
+        letter-spacing: 0.08em;
+      }
+
+      .gallery-photo-placeholder span:last-child,
+      .stamp-card .gallery-wish {
+        display: none;
+      }
+
+      .stamp-card .gallery-meta {
+        padding: 7px 2px 2px;
+      }
+
+      .stamp-card .gallery-title {
+        display: -webkit-box;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        font-size: 9px;
+        line-height: 1.35;
+        letter-spacing: 0.08em;
+      }
+
+      #chapter-gallery {
+        padding-top: 40px;
+        padding-bottom: 40px;
+      }
+
+      #chapter-gallery > div:first-child {
+        margin-bottom: 20px;
+      }
+
+      #terrace-sky {
+        height: 290px;
+      }
+
+      #terrace-stars-layer button {
+        width: 44px;
+        height: 44px;
+      }
+
+      #star-observation-box {
+        min-height: 112px;
+      }
+
+      #chapter-pass .nocturne-card {
+        border-radius: 20px;
+      }
+
+      #vouchers-container {
+        gap: 12px;
+        padding: 16px;
+      }
+
+      #vouchers-container > button {
+        min-height: 150px;
+      }
+
+      #chapter-stars .nocturne-card,
+      #chapter-letter .nocturne-card {
+        border-radius: 20px;
+      }
+
+      #chapter-stars .nocturne-card {
+        padding: 20px 12px;
+      }
+
+      #s21 {
+        border-radius: 14px;
+      }
+
+      #s21-reset,
+      #s21-all {
+        min-height: 44px;
+        flex: 1;
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      #chapter-stars .nocturne-card > div:last-child > div {
+        width: 100%;
+      }
+
+      #chapter-letter .nocturne-card {
+        padding: 24px 20px;
+      }
+
+      #chapter-letter h2 {
+        font-size: 2.35rem;
+      }
+
+      #chapter-letter .space-y-4 p {
+        line-height: 1.75;
+      }
+
+      #blow-candle-btn {
+        width: 100%;
+        min-height: 48px;
+      }
+
+      #gallery-lightbox {
+        padding: 12px;
+      }
+
+      #lb-img {
+        max-height: 58svh;
+      }
+
+      #lb-prev,
+      #lb-next {
+        top: auto;
+        bottom: 18px;
+        width: 44px;
+        height: 44px;
+      }
+
+      #lb-prev {
+        left: 18px;
+      }
+
+      #lb-next {
+        right: 18px;
+      }
+
+      #gallery-lightbox figure {
+        margin-bottom: 40px;
+      }
+
+      #hydration-toast {
+        bottom: max(12px, env(safe-area-inset-bottom));
+      }
+
+      #curator-modal,
+      #gallery-lightbox {
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    }
+
+    @media (max-width: 380px) {
+      #top-nav a span:last-child {
+        max-width: 92px;
+      }
+
+      #top-nav a {
+        gap: 6px;
+      }
+
+      #top-nav .nocturne-card > div {
+        gap: 4px;
+      }
+
+      #threshold h1 {
+        font-size: 2.35rem;
+      }
+
+      #threshold-moon {
+        width: 104px;
+        height: 104px;
+      }
+
+      #terrace-sky {
+        height: 260px;
+      }
+
+      #chapter-stars .nocturne-card > div:last-child {
+        align-items: stretch;
+      }
+
+      #s21-reset,
+      #s21-all {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-starlight/30">
+
+  <!-- Ambient Grain & Starfield Canvas -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <canvas id="nocturne-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+  <!-- Floating Top Bar -->
+  <header id="top-nav" class="fixed top-0 inset-x-0 z-40 transition-all duration-500 opacity-0 pointer-events-none">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-3 sm:pt-4">
+      <div class="nocturne-card rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+        <a href="#threshold" class="flex items-center gap-2.5 group">
+          <span class="w-2.5 h-2.5 rounded-full bg-starlight animate-pulse shadow-[0_0_8px_#28C2B8]"></span>
+          <span class="font-mono text-xs tracking-widest uppercase text-parchment/90 group-hover:text-rose-light transition-colors">
+            09.12 <span class="hidden sm:inline text-moonlight/55">// SRAVYA.ARCHIVE</span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-3.5 lg:gap-4 text-xs font-mono text-moonlight/75">
+          <a href="#chapter-gallery" class="hover:text-rose-light transition-colors">I. Gallery</a>
+          <a href="#chapter-terrace" class="hover:text-starlight transition-colors">II. Terrace</a>
+          <a href="#chapter-pass" class="hover:text-rose-light transition-colors">III. Pass</a>
+          <a href="#chapter-stars" class="hover:text-starlight transition-colors">IV. 21 Stars</a>
+          <a href="#chapter-letter" class="hover:text-rose-light transition-colors">V. Dec 9</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="hydration-trigger" type="button" title="Hydration Check"
+            class="px-3 py-1.5 rounded-full text-xs font-mono bg-starlight/15 text-starlight border border-starlight/35 hover:bg-starlight/25 transition-all flex items-center gap-1.5">
+            <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5c2.8 3.8 6 6.6 6 10.1a6 6 0 1 1-12 0c0-3.5 3.2-6.3 6-10.1Z" />
+            </svg>
+            <span class="hidden sm:inline">Hydrate</span>
+          </button>
+
+          <button id="sound-toggle" type="button" aria-label="Toggle ambient chimes"
+            class="w-8 h-8 rounded-full bg-white/5 border border-rose/25 hover:border-starlight/50 flex items-center justify-center text-moonlight/80 hover:text-starlight transition-all">
+            <svg id="sound-icon-off" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM22 9l-6 6M16 9l6 6"/>
+            </svg>
+            <svg id="sound-icon-on" class="w-4 h-4 hidden text-starlight" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hydration Toast -->
+  <div id="hydration-toast" role="status" aria-live="polite"
+    class="fixed bottom-5 right-4 left-4 sm:left-auto sm:right-6 sm:max-w-sm z-50 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-500">
+    <div class="nocturne-card rounded-2xl p-4 border-starlight/40 flex items-start gap-3.5 shadow-2xl">
+      <div class="w-9 h-9 rounded-xl bg-starlight/15 border border-starlight/35 flex items-center justify-center text-starlight shrink-0">
+        <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5c2.8 3.8 6 6.6 6 10.1a6 6 0 1 1-12 0c0-3.5 3.2-6.3 6-10.1Z" />
+        </svg>
+      </div>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-starlight">Recurring Reminder</span>
+          <button id="hydration-close" type="button" aria-label="Close reminder" class="text-moonlight/55 hover:text-parchment">
+            <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 6 12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+        <p class="text-sm text-parchment font-medium mt-0.5">"Drink your water from time to time."</p>
+        <p class="text-xs text-moonlight/75 mt-1">Also: "You ate a mari?" — mandatory late-night check-in.</p>
+      </div>
+    </div>
+  </div>
+
+  <main class="relative z-10">
+
+    <!-- ========================================================================
+         OPENING THRESHOLD
+         ======================================================================== -->
+    <section id="threshold" class="min-h-screen flex flex-col items-center justify-center px-5 py-16 text-center relative">
+      <div class="max-w-2xl mx-auto flex flex-col items-center">
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-twilight/60 border border-rose/30 mb-8">
+          <span class="w-1.5 h-1.5 rounded-full bg-starlight shadow-[0_0_8px_#28C2B8]"></span>
+          <span class="font-mono text-[11px] sm:text-xs tracking-[0.2em] uppercase text-rose-light/90">
+            12:00 AM // DECEMBER 09, 2005 — 2026
+          </span>
+        </div>
+
+        <button id="tune-frequency-btn" type="button" aria-label="Tune into Sravya's Frequency"
+          class="group relative w-44 h-44 sm:w-52 sm:h-52 rounded-full flex items-center justify-center mb-9 focus:outline-none">
+          <span class="absolute inset-0 rounded-full border border-dashed border-starlight/35 animate-[spin_28s_linear_infinite]"></span>
+          <span class="absolute inset-3 rounded-full border border-rose/35 animate-[spin_20s_linear_infinite_reverse]"></span>
+          <span id="threshold-moon" class="moon-orb w-28 h-28 sm:w-32 sm:h-32 rounded-full flex flex-col items-center justify-center relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-5 left-6 w-4 h-4 rounded-full bg-obsidian/10"></span>
+            <span class="absolute bottom-6 right-7 w-6 h-6 rounded-full bg-obsidian/10"></span>
+            <span class="absolute top-12 right-5 w-2.5 h-2.5 rounded-full bg-obsidian/10"></span>
+            <span class="font-mono text-[10px] tracking-widest uppercase text-obsidian/75 font-semibold z-10">09.12</span>
+            <span class="font-serif italic text-sm text-obsidian/90 font-semibold z-10">Tap to tune</span>
+          </span>
+        </button>
+
+        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-tight text-parchment leading-[1.08] mb-5">
+          Nocturne &amp; <span class="italic rose-gold-gradient">Rose Gold</span>
+        </h1>
+
+        <p class="font-serif italic text-xl sm:text-2xl text-moonlight/90 max-w-lg mb-4">
+          "Todayy is your birthdayyyyyyy."
+        </p>
+
+        <p class="text-sm sm:text-base text-moonlight/75 max-w-md leading-relaxed mb-9">
+          An interactive archive of framed moments, starlit terrace skies, and 21 years of Sravya.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center gap-3.5">
+          <button id="enter-archive-btn" type="button"
+            class="px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-light via-rose to-[#D48B79] text-obsidian font-semibold text-sm tracking-wide hover:from-starlight hover:to-sage hover:text-obsidian transition-all duration-300 shadow-[0_0_30px_rgba(224,163,147,0.28)] flex items-center gap-2.5">
+            <span>Tune into 09.12 // Sravya's Frequency</span>
+            <svg aria-hidden="true" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+
+        <p class="font-mono text-[11px] text-moonlight/45 mt-10">
+          21ST ORBIT EDITION • TEAL, TURQUOISE &amp; ROSE GOLD ARCHIVE
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CHAPTER I: VISUAL GALLERY WITH BIRTHDAY WISHES
+         ======================================================================== -->
+    <section id="chapter-gallery" class="reveal-section max-w-6xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
+      <div class="text-center mb-12">
+        <span class="font-mono text-xs tracking-[0.22em] uppercase text-rose-light">Chapter I // Frames &amp; Wishes</span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2.5">
+          21 Years, <span class="italic rose-gold-shimmer">Framed</span>
+        </h2>
+        <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 max-w-xl mx-auto mt-2">
+          A few moments, each with a wish attached. Tap any frame to open it.
+        </p>
+      </div>
+
+      <div id="gallery-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-6"></div>
+    </section>
+
+    <!-- ========================================================================
+         CHAPTER II: THE MOON & TERRACE
+         ======================================================================== -->
+    <section id="chapter-terrace" class="reveal-section max-w-4xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
+      <div class="text-center mb-10">
+        <span class="font-mono text-xs tracking-[0.22em] uppercase text-rose-light">Chapter II // Nocturnal Observation</span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2.5">
+          When the Sky Had No Stars
+        </h2>
+        <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 max-w-xl mx-auto mt-2">
+          "Terrace meeda unna... Moon ni chustu... And eeroju sky lo stars levu... He's all alone... I like moon."
+        </p>
+        <p class="text-xs sm:text-sm text-moonlight/65 mt-3">
+          Tap each unlit star in the night sky below so the moon doesn't have to sit alone tonight.
+        </p>
+      </div>
+
+      <div class="nocturne-card rounded-3xl p-5 sm:p-8 relative overflow-hidden">
+        <div id="terrace-sky" class="relative w-full h-80 sm:h-96 rounded-2xl bg-gradient-to-b from-[#031114] via-[#062228] to-[#0B353E] border border-rose/20 overflow-hidden select-none">
+
+          <div id="terrace-moon" class="moon-orb absolute top-8 right-8 sm:top-10 sm:right-14 w-16 h-16 sm:w-20 sm:h-20 rounded-full flex items-center justify-center">
+            <span class="absolute top-3 left-4 w-2.5 h-2.5 rounded-full bg-obsidian/10"></span>
+            <span class="absolute bottom-4 right-5 w-3.5 h-3.5 rounded-full bg-obsidian/10"></span>
+          </div>
+
+          <svg class="absolute bottom-0 inset-x-0 w-full h-16 text-[#031013] pointer-events-none" viewBox="0 0 800 80" preserveAspectRatio="none">
+            <path fill="currentColor" d="M0,80 L0,48 L120,48 L120,38 L135,38 L135,48 L360,48 L360,34 L440,34 L440,48 L670,48 L670,40 L685,40 L685,48 L800,48 L800,80 Z" />
+          </svg>
+
+          <div id="terrace-stars-layer" class="absolute inset-0"></div>
+
+          <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/80 border border-starlight/25 font-mono text-[11px] text-moonlight/85">
+            Stars Lit: <span id="stars-lit-count" class="text-starlight font-semibold">0</span> / <span id="stars-total-count">6</span>
+          </div>
+        </div>
+
+        <div id="star-observation-box" class="mt-5 p-4 sm:p-5 rounded-2xl bg-obsidian/55 border border-rose/20 min-h-[5.5rem] flex flex-col justify-center transition-all">
+          <span id="star-obs-label" class="font-mono text-[11px] uppercase tracking-wider text-starlight">
+            Awaiting Starlight
+          </span>
+          <p id="star-obs-text" class="text-sm sm:text-base text-parchment/90 mt-1 leading-relaxed">
+            Tap any faint star in the sky above to reveal something Atif quietly noticed about you.
+          </p>
+        </div>
+
+        <div class="mt-6 pt-6 border-t border-rose/20 text-center">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-rose">
+            Written For The Terrace Sky
+          </span>
+          <blockquote class="font-serif italic text-xl sm:text-2xl text-parchment leading-relaxed mt-3 max-w-lg mx-auto">
+            "Sitare saare dhal chuke hai,<br />
+            Chand ki tarah mai akela reh gaya...<br />
+            Phir socha Mai saath hu iss chand ke,<br />
+            Tho hum dono akele kaise hai bhala?"
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CHAPTER III: BOARDING PASS
+         ======================================================================== -->
+    <section id="chapter-pass" class="reveal-section max-w-4xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
+      <div class="text-center mb-12">
+        <span class="font-mono text-xs tracking-[0.22em] uppercase text-starlight">Chapter III // Pending IOU's</span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2.5">
+          The Imposter's Boarding Pass
+        </h2>
+        <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 mt-2">
+          "Anyways we'll meet any day, sooner or later" — even if Atif is the only imposter on the Aakash gang trip.
+        </p>
+        <p class="text-xs sm:text-sm text-moonlight/65 mt-2">
+          Tap each clause below to officially stamp and validate your birthday vouchers.
+        </p>
+      </div>
+
+      <div class="nocturne-card rounded-3xl overflow-hidden border-rose/35 shadow-2xl">
+        <div class="bg-gradient-to-r from-twilight via-midnight to-twilight px-6 sm:px-8 py-5 border-b border-rose/20 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-starlight block">OFFICIAL FUTURE HANGOUT PERMIT</span>
+            <h3 class="font-serif text-2xl sm:text-3xl rose-gold-gradient font-semibold">SRAVYA // BIRTHDAY EDITION</h3>
+          </div>
+          <div class="text-right font-mono text-xs">
+            <div class="text-moonlight/65">PASSENGER</div>
+            <div class="text-parchment font-semibold">DR. CATWOMAN (SR. BY 8 MOS)</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 px-6 sm:px-8 py-4 bg-obsidian/45 border-b border-rose/15 font-mono text-xs">
+          <div>
+            <span class="text-moonlight/55 block text-[10px]">STATUS</span>
+            <span class="text-starlight">SOONER OR LATER</span>
+          </div>
+          <div>
+            <span class="text-moonlight/55 block text-[10px]">CREW</span>
+            <span class="text-parchment">AAKASH GANG + 1 IMPOSTER</span>
+          </div>
+          <div>
+            <span class="text-moonlight/55 block text-[10px]">DIETARY RULE</span>
+            <span class="text-rose">ZERO BEETROOT</span>
+          </div>
+          <div>
+            <span class="text-moonlight/55 block text-[10px]">VALIDITY</span>
+            <span class="text-rose-light">NO EXPIRY</span>
+          </div>
+        </div>
+
+        <div id="vouchers-container" class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+        <div class="ticket-perforation px-6 sm:px-8 py-4 bg-obsidian/45 border-t border-dashed border-rose/25 flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-[11px] text-moonlight/65">
+          <span>ISSUED: 09 DEC 2026 // 12:00 AM</span>
+          <span id="stamps-status-text" class="text-starlight">0 / 4 Vouchers Validated</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CHAPTER IV: 21 STARS
+         ======================================================================== -->
+    <section id="chapter-stars" class="reveal-section max-w-4xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
+      <div class="text-center mb-10">
+        <span class="font-mono text-xs tracking-[0.22em] uppercase text-rose">Chapter IV // Constellation Ritual</span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2.5">
+          21 Stars <span class="italic rose-gold-gradient">For You</span>
+        </h2>
+        <p class="font-serif italic text-lg sm:text-xl text-moonlight/85 max-w-lg mx-auto mt-2">
+          Trace your finger or cursor across the dark canvas to ignite all 21 stars and reveal the constellation written for tonight.
+        </p>
+      </div>
+
+      <div class="nocturne-card rounded-3xl p-6 sm:p-10 border-rose/35 relative overflow-hidden">
+        <div class="absolute -top-24 -left-24 w-56 h-56 rounded-full bg-starlight/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-56 h-56 rounded-full bg-rose/10 blur-3xl pointer-events-none"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b border-rose/20">
+          <div class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-starlight">
+            <span class="w-1.5 h-1.5 rounded-full bg-starlight shadow-[0_0_8px_#28C2B8]"></span>
+            <span>Constellation Lock</span>
+          </div>
+          <p id="s21-hint" class="font-mono text-xs text-rose-light" aria-live="polite">
+            0 / 21 Stars Lit — Trace across the sky
+          </p>
+        </div>
+
+        <div class="relative max-w-md mx-auto">
+          <canvas id="s21"
+            class="block w-full rounded-2xl bg-gradient-to-b from-[#031114] via-[#062228] to-[#0B353E] border border-rose/25 shadow-inner cursor-crosshair"
+            style="aspect-ratio: 1; touch-action: none;"></canvas>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-rose/20 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <span class="font-serif italic text-base text-moonlight/80">
+            "One star for every orbit around the sun."
+          </span>
+          <div class="flex items-center gap-3">
+            <button id="s21-reset" type="button"
+              class="px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-moonlight/75 hover:text-parchment border border-white/10 font-mono text-[11px] uppercase tracking-wider transition-all inline-flex items-center gap-2">
+              <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5" />
+              </svg>
+              Reset Sky
+            </button>
+            <button id="s21-all" type="button"
+              class="px-5 py-2 rounded-full bg-starlight/15 hover:bg-starlight/25 text-starlight border border-starlight/35 font-mono text-[11px] uppercase tracking-wider transition-all inline-flex items-center gap-2">
+              <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m12 3 2.6 5.3L20 11l-5.4 2.7L12 19l-2.6-5.3L4 11l5.4-2.7L12 3Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19 16 .9 1.8L22 19l-2.1 1.1L19 22l-1-1.9L16 19l2-.9L19 16Z" />
+              </svg>
+              Light All 21 Stars
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CHAPTER V: LETTER & CANDLE
+         ======================================================================== -->
+    <section id="chapter-letter" class="reveal-section max-w-3xl mx-auto px-5 sm:px-6 py-20 sm:py-28">
+      <div class="nocturne-card rounded-3xl p-7 sm:p-12 border-rose/35 relative overflow-hidden">
+        <div class="flex items-center justify-between mb-8">
+          <span class="font-mono text-xs tracking-[0.22em] uppercase text-starlight">Chapter V // 09.12.2005</span>
+          <span class="font-mono text-xs text-rose">21st Orbit</span>
+        </div>
+
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment leading-tight mb-6">
+          Happy 21st Birthday, <span class="italic rose-gold-gradient">Sravya.</span>
+        </h2>
+
+        <div class="space-y-4 text-sm sm:text-base text-moonlight/90 leading-relaxed font-normal">
+          <p>
+            Looking back at how everything clicked so effortlessly, it's honestly wild how natural it has always felt. Being <span class="text-parchment font-medium">"same soul living in different bodies"</span>—from late-night study sessions and mutton biryani cravings to hospital posting updates and reminding each other to drink water—you genuinely became <span class="text-parchment font-medium">one of the rarest friends I've ever had</span>.
+          </p>
+          <p>
+            What I appreciate most about you isn't just the effortless humor or the <span class="italic text-starlight">"Vibe mukyam bigulu"</span> energy—it's how deeply you care about the people around you, how dedicated you are to becoming an incredible doctor even on the most exhausting days, and how completely genuine and free of sarcasm you always are.
+          </p>
+          <p>
+            As you turn 21 today—officially maintaining your 8-month seniority flex—I hope this year brings you peaceful nights where the sky is full of stars, pediatric wards that actually let you sleep early, unlimited pot kulfi, zero beetroot anywhere near your plate, and everything you've been quietly working toward.
+          </p>
+          <p>
+            No rush, no pressure—whether it's a random coffee run, the Aakash gang trip, or shooting that travel montage, we'll cross paths sooner or later. Until then, keep shining, Doctor Ji.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-rose/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p class="font-serif italic text-xl text-parchment">Always rooting for you,</p>
+            <p class="font-mono text-xs text-starlight mt-0.5">— Atif (your favorite imposter twin)</p>
+          </div>
+          <div class="font-mono text-[11px] text-rose-light/80">
+            <span class="inline-flex items-center gap-2">
+              <svg aria-hidden="true" class="w-4 h-4 text-rose-light" fill="none" stroke="currentColor" stroke-width="1.45" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7c-1.7-2.4-5.3-1.5-5.2 1.2.1 2.6 5.2 6 5.2 6s5.1-3.4 5.2-6C17.3 5.5 13.7 4.6 12 7Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14.2c-1.8 2-2.4 4.2-2 6.3m2-6.3c1.5 1.2 3.2 1.3 4.7.5M10.4 17.1c-1.7-1.3-3.2-1.4-4.5-.3m4.5.3c1 .1 2-.1 2.9-.5" />
+              </svg>
+              <span>Rose Gold for you</span>
+              <span aria-hidden="true" class="text-moonlight/50">&amp;</span>
+              <svg aria-hidden="true" class="w-4 h-4 text-starlight" fill="none" stroke="currentColor" stroke-width="1.45" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 20c-4.1 0-7.3-2.4-8.5-5.8 2.5-.1 4.5.6 5.9 2.3-1.3-4.2-.2-8 2.6-11.5 2.8 3.5 3.9 7.3 2.6 11.5 1.4-1.7 3.4-2.4 5.9-2.3C19.3 17.6 16.1 20 12 20Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v15" />
+              </svg>
+              <span>Lilies for me</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="mt-10 p-6 rounded-2xl bg-obsidian/75 border border-rose/25 text-center">
+          <div class="flex justify-center mb-4">
+            <svg id="birthday-candle-svg" class="w-16 h-24 overflow-visible" viewBox="0 0 64 96">
+              <circle id="flame-halo" cx="32" cy="22" r="18" fill="rgba(242, 201, 190, 0.25)" class="transition-opacity duration-700" />
+              <path id="candle-flame" class="candle-flame transition-opacity duration-500"
+                d="M32 8 C37 16, 39 22, 32 28 C25 22, 27 16, 32 8 Z" fill="#E0A393" />
+              <path id="candle-flame-inner" class="candle-flame transition-opacity duration-500"
+                d="M32 13 C34.5 18, 35.5 21.5, 32 25 C28.5 21.5, 29.5 18, 32 13 Z" fill="#FFFDFB" />
+              <path id="candle-smoke" d="M29 29 C24 23, 38 20, 31 13" />
+              <line x1="32" y1="28" x2="32" y2="34" stroke="#B5CED1" stroke-width="1.5" stroke-linecap="round" />
+              <rect x="24" y="34" width="16" height="52" rx="4" fill="#F4F7F7" />
+              <path d="M24 44 L40 49 L40 54 L24 49 Z" fill="#28C2B8" opacity="0.88" />
+              <path d="M24 62 L40 67 L40 72 L24 67 Z" fill="#E0A393" opacity="0.9" />
+            </svg>
+          </div>
+
+          <p id="wish-prompt-text" class="font-serif italic text-lg sm:text-xl text-parchment mb-4">
+            Close your eyes for a second, make a quiet wish for 21, and blow out the candle.
+          </p>
+
+          <button id="blow-candle-btn" type="button"
+            class="px-6 py-3 rounded-full bg-gradient-to-r from-rose/25 to-starlight/20 hover:from-rose/40 hover:to-starlight/35 text-parchment border border-rose/45 font-mono text-xs uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2">
+            <svg aria-hidden="true" class="w-4 h-4 text-rose-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m12 3 2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5L12 3Z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="m19 16 .8 1.7L22 19l-2.2 1.1L19 22l-.9-1.9L16 19l2.1-.9L19 16Z" />
+            </svg>
+            Make a Wish &amp; Blow Out Candle
+          </button>
+
+          <div id="wish-celebration" class="hidden mt-4 pt-4 border-t border-rose/20">
+            <p class="font-serif italic text-xl text-rose-light">
+              Wish locked into the 09.12 archive. May every single one come true, Sravya.
+            </p>
+            <button id="relight-candle-btn" type="button" class="mt-2 font-mono text-[11px] text-starlight/80 hover:text-parchment underline">
+              Relight candle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-rose/15 py-10 px-5 text-center">
+    <div class="max-w-3xl mx-auto flex flex-col items-center gap-3">
+      <p class="font-serif italic text-base text-moonlight/80">
+        "Drink your water from time to time."
+      </p>
+      <button id="curator-secret-trigger" type="button"
+        class="font-mono text-[11px] tracking-widest uppercase text-moonlight/45 hover:text-starlight transition-colors">
+        v2.1 // SRAVYA.ARCHIVE • TEAL &amp; ROSE GOLD • 09.12.2026
+      </button>
+      <p class="font-mono text-[10px] text-moonlight/35">
+        Tip: Tap version tag 5x (or press Shift+E) to open the Memory Curator Drawer
+      </p>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox -->
+  <div id="gallery-lightbox" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-obsidian/95 backdrop-blur-md">
+    <button id="lb-close" type="button" aria-label="Close"
+      class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-parchment flex items-center justify-center">
+      <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m6 6 12 12M18 6 6 18" />
+      </svg>
+    </button>
+    <button id="lb-prev" type="button" aria-label="Previous"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-parchment flex items-center justify-center">
+      <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6" />
+      </svg>
+    </button>
+    <button id="lb-next" type="button" aria-label="Next"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-parchment flex items-center justify-center">
+      <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6" />
+      </svg>
+    </button>
+
+    <figure class="max-w-2xl w-full text-center">
+      <img id="lb-img" src="" alt="" class="mx-auto max-h-[68vh] w-auto max-w-full rounded-2xl border border-rose/30 shadow-2xl object-contain" />
+      <figcaption class="mt-5">
+        <span id="lb-title" class="font-mono text-[11px] uppercase tracking-[0.2em] text-starlight"></span>
+        <p id="lb-wish" class="font-serif italic text-xl sm:text-2xl text-parchment mt-2 leading-relaxed"></p>
+        <span id="lb-count" class="font-mono text-[11px] text-moonlight/55 mt-3 block"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Hidden Curator Drawer (vouchers only) -->
+  <div id="curator-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/85 backdrop-blur-md">
+    <div class="nocturne-card rounded-3xl max-w-lg w-full p-6 sm:p-8 border-starlight/40 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-rose/20">
+        <div>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-starlight">Curator Mode // Local Storage</span>
+          <h3 class="font-serif text-2xl rose-gold-gradient font-semibold">Add a New Voucher</h3>
+        </div>
+        <button id="close-curator-btn" type="button" aria-label="Close curator" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 text-parchment flex items-center justify-center">
+          <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-xs text-moonlight/75 mt-3 leading-relaxed">
+        Add new future hangout vouchers directly to this browser's boarding pass.
+      </p>
+
+      <form id="curator-form" class="mt-5 space-y-4">
+        <div>
+          <label class="block font-mono text-[11px] uppercase text-moonlight/80 mb-1.5">Voucher Title</label>
+          <input id="curator-title" type="text" required placeholder="e.g., 'Pot Kulfi Run' or 'Dandeli Reunion'"
+            class="w-full rounded-xl bg-obsidian border border-rose/25 px-3.5 py-2.5 text-sm text-parchment placeholder-moonlight/35 focus:outline-none focus:border-starlight" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-[11px] uppercase text-moonlight/80 mb-1.5">Description</label>
+          <textarea id="curator-desc" rows="3" required placeholder="Write the voucher details..."
+            class="w-full rounded-xl bg-obsidian border border-rose/25 px-3.5 py-2.5 text-sm text-parchment placeholder-moonlight/35 focus:outline-none focus:border-starlight"></textarea>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button id="reset-custom-data-btn" type="button" class="font-mono text-xs text-rose hover:underline">
+            Reset Custom Additions
+          </button>
+          <button type="submit" class="px-5 py-2.5 rounded-full bg-starlight text-obsidian font-mono text-xs font-semibold uppercase tracking-wider hover:bg-rose-light transition-colors">
+            Save to Archive
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       DATA & INTERACTIVE ENGINE
+       ========================================================================== -->
+  <script>
+    const SRAVYA_ARCHIVE = {
+      starObservations: [
+        { x: 18, y: 24, label: "Star 01 // Dedication",
+          text: "Even after exhausting morning rounds in the wards and dense pediatric neurology notes, you still show up with warmth for everyone around you." },
+        { x: 34, y: 16, label: "Star 02 // Authenticity",
+          text: "Zero fake politeness, zero hidden sarcasm—what you say is always real, direct, and grounded." },
+        { x: 52, y: 28, label: "Star 03 // Effortless Humor",
+          text: "You can turn a mundane five-minute check-in into an hour of laughing over cinema takes and inside jokes." },
+        { x: 26, y: 46, label: "Star 04 // Quiet Care",
+          text: "Remembering the smallest details—whether someone ate, drank water, or made it home safe." },
+        { x: 64, y: 44, label: "Star 05 // Resilience",
+          text: "Handling 3rd-year med school pressure with a calm grit you rarely give yourself enough credit for." },
+        { x: 45, y: 54, label: "Star 06 // The Moon's Company",
+          text: "When the terrace sky feels empty, remember you're never actually sitting under it alone." }
+      ],
+
+      vouchers: [
+        { code: "VOUCHER // 01", title: "Unlimited Mutton Biryani & Pot Kulfi",
+          desc: "Redeemable post-postings. Separate pot kulfis guaranteed so nobody has to share.", stamp: "APPROVED" },
+        { code: "VOUCHER // 02", title: "The Aakash Gang + Imposter Expedition",
+          desc: "One official group hangout—no cancellations, no excuses, sooner or later.", stamp: "CONFIRMED" },
+        { code: "VOUCHER // 03", title: "Late-Night Terrace & Coffee Run",
+          desc: "Good coffee, zero hospital talk unless requested, and a sky full of stars.", stamp: "VALIDATED" },
+        { code: "VOUCHER // 04", title: "Certified Beetroot-Free Zone",
+          desc: "Lifetime diplomatic immunity against beetroot on any menu we ever order from.", stamp: "ENFORCED" }
+      ]
+    };
+
+    // Custom additions (vouchers) from localStorage
+    const CUSTOM_STORAGE_KEY = "sravya_archive_custom_v2";
+    function loadCustomData() {
+      try {
+        const raw = localStorage.getItem(CUSTOM_STORAGE_KEY);
+        if (!raw) return { vouchers: [] };
+        return JSON.parse(raw);
+      } catch {
+        return { vouchers: [] };
+      }
+    }
+
+    function saveCustomData(data) {
+      try { localStorage.setItem(CUSTOM_STORAGE_KEY, JSON.stringify(data)); } catch {}
+    }
+
+    // ========================================================================
+    // 1. AMBIENT STARFIELD CANVAS
+    // ========================================================================
+    const canvas = document.getElementById("nocturne-canvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function initParticles() {
+      particles = [];
+      const count = Math.min(75, Math.floor((window.innerWidth * window.innerHeight) / 18000));
+      const palette = ["rgba(242, 201, 190, 0.55)", "rgba(40, 194, 184, 0.55)", "rgba(244, 247, 247, 0.4)"];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.6 + 0.4,
+          vx: (Math.random() - 0.5) * 0.14,
+          vy: (Math.random() - 0.5) * 0.14,
+          alpha: Math.random() * 0.6 + 0.2,
+          phase: Math.random() * Math.PI * 2,
+          color: palette[i % palette.length]
+        });
+      }
+    }
+
+    function animateCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.phase += 0.015;
+        if (p.x < 0) p.x = canvas.width;
+        if (p.x > canvas.width) p.x = 0;
+        if (p.y < 0) p.y = canvas.height;
+        if (p.y > canvas.height) p.y = 0;
+
+        const twinkle = 0.65 + 0.35 * Math.sin(p.phase);
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = p.alpha * twinkle;
+        ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(animateCanvas);
+    }
+
+    window.addEventListener("resize", () => {
+      resizeCanvas();
+      initParticles();
+    });
+    resizeCanvas();
+    initParticles();
+    animateCanvas();
+
+    // ========================================================================
+    // 2. THRESHOLD FREQUENCY DIAL & NAVIGATION
+    // ========================================================================
+    const topNav = document.getElementById("top-nav");
+    const thresholdMoon = document.getElementById("threshold-moon");
+    const tuneBtn = document.getElementById("tune-frequency-btn");
+    const enterBtn = document.getElementById("enter-archive-btn");
+
+    function awakenFrequency() {
+      thresholdMoon.classList.add("awakened");
+      topNav.classList.remove("opacity-0", "pointer-events-none");
+      playSoftChime(523.25);
+      const target = document.getElementById("chapter-gallery");
+      if (target) target.scrollIntoView({ behavior: "smooth" });
+    }
+
+    tuneBtn.addEventListener("click", awakenFrequency);
+    enterBtn.addEventListener("click", awakenFrequency);
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 260) {
+        topNav.classList.remove("opacity-0", "pointer-events-none");
+      }
+    });
+
+    // ========================================================================
+    // 3. TERRACE NIGHT SKY INTERACTIVE STARS
+    // ========================================================================
+    const starsLayer = document.getElementById("terrace-stars-layer");
+    const starsLitCount = document.getElementById("stars-lit-count");
+    const starsTotalCount = document.getElementById("stars-total-count");
+    const starObsLabel = document.getElementById("star-obs-label");
+    const starObsText = document.getElementById("star-obs-text");
+    const terraceMoon = document.getElementById("terrace-moon");
+    const litStars = new Set();
+
+    function renderTerraceStars() {
+      starsTotalCount.textContent = SRAVYA_ARCHIVE.starObservations.length;
+      starsLayer.innerHTML = "";
+
+      SRAVYA_ARCHIVE.starObservations.forEach((star, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", star.label);
+        btn.style.left = `${star.x}%`;
+        btn.style.top = `${star.y}%`;
+        btn.className = "group absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center focus:outline-none";
+
+        btn.innerHTML = `
+          <span class="star-halo absolute inset-1 rounded-full bg-starlight/0 group-hover:bg-starlight/20 transition-all duration-500"></span>
+          <span class="star-core w-2.5 h-2.5 rounded-full bg-moonlight/45 group-hover:bg-rose-light group-hover:scale-125 transition-all duration-300 shadow-[0_0_8px_rgba(242,201,190,0.4)]"></span>
+        `;
+
+        btn.addEventListener("click", () => {
+          litStars.add(idx);
+          const core = btn.querySelector(".star-core");
+          const halo = btn.querySelector(".star-halo");
+          core.className = "star-core star-lit w-3.5 h-3.5 rounded-full bg-rose-light scale-125 shadow-[0_0_16px_#28C2B8,0_0_28px_#E0A393] transition-all duration-500";
+          halo.className = "star-halo absolute inset-0 rounded-full bg-starlight/25 animate-ping";
+          setTimeout(() => halo.classList.remove("animate-ping"), 700);
+
+          starsLitCount.textContent = litStars.size;
+          starObsLabel.textContent = star.label;
+          starObsText.textContent = star.text;
+          playSoftChime(659.25 + idx * 45);
+
+          if (litStars.size === SRAVYA_ARCHIVE.starObservations.length) {
+            terraceMoon.classList.add("awakened");
+            starObsLabel.textContent = "All 6 Stars Lit // Sky Complete";
+          }
+        });
+
+        starsLayer.appendChild(btn);
+      });
+    }
+
+    // ========================================================================
+    // 4. BOARDING PASS STAMPABLE VOUCHERS
+    // ========================================================================
+    const vouchersContainer = document.getElementById("vouchers-container");
+    const stampsStatusText = document.getElementById("stamps-status-text");
+    const stampedSet = new Set();
+
+    function renderVouchers() {
+      const custom = loadCustomData();
+      const allVouchers = [...SRAVYA_ARCHIVE.vouchers, ...(custom.vouchers || [])];
+      vouchersContainer.innerHTML = "";
+      stampsStatusText.textContent = `${stampedSet.size} / ${allVouchers.length} Vouchers Validated`;
+
+      allVouchers.forEach((v, idx) => {
+        const box = document.createElement("button");
+        box.type = "button";
+        box.className = "relative text-left rounded-2xl bg-obsidian/65 border border-rose/25 hover:border-starlight/50 p-5 transition-all overflow-hidden group";
+
+        const isStamped = stampedSet.has(idx);
+        box.innerHTML = `
+          <span class="font-mono text-[10px] tracking-widest uppercase text-starlight block mb-1.5">${v.code}</span>
+          <h4 class="font-serif text-xl text-parchment font-semibold mb-1.5">${v.title}</h4>
+          <p class="text-xs text-moonlight/75 leading-relaxed">${v.desc}</p>
+          <span class="mt-3 inline-block font-mono text-[10px] uppercase tracking-wider text-rose-light/80 group-hover:text-starlight">
+            ${isStamped ? '<svg aria-hidden="true" class="inline-block w-3 h-3 mr-1 align-[-2px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6" /></svg>Validated' : "Tap to stamp voucher"}
+          </span>
+          <div class="voucher-stamp ${isStamped ? 'stamp-applied' : 'hidden'} absolute top-3 right-3 px-2.5 py-1 rounded border-2 border-rose text-rose font-mono text-[10px] font-bold tracking-widest uppercase bg-obsidian/85">
+            ${v.stamp || "APPROVED"}
+          </div>
+        `;
+
+        box.addEventListener("click", () => {
+          if (!stampedSet.has(idx)) {
+            stampedSet.add(idx);
+            const stampEl = box.querySelector(".voucher-stamp");
+            stampEl.classList.remove("hidden");
+            stampEl.classList.add("stamp-applied");
+            box.classList.add("border-starlight/55");
+            stampsStatusText.textContent = `${stampedSet.size} / ${allVouchers.length} Vouchers Validated`;
+            playSoftChime(783.99);
+          }
+        });
+
+        vouchersContainer.appendChild(box);
+      });
+    }
+
+    // ========================================================================
+    // 5. BIRTHDAY CANDLE WISH RITUAL
+    // ========================================================================
+    const blowCandleBtn = document.getElementById("blow-candle-btn");
+    const relightCandleBtn = document.getElementById("relight-candle-btn");
+    const birthdayCandle = document.getElementById("birthday-candle-svg");
+    const flameHalo = document.getElementById("flame-halo");
+    const wishCelebration = document.getElementById("wish-celebration");
+    const wishPromptText = document.getElementById("wish-prompt-text");
+
+    blowCandleBtn.addEventListener("click", () => {
+      birthdayCandle.classList.add("is-out");
+      flameHalo.style.opacity = "0";
+      blowCandleBtn.classList.add("hidden");
+      wishPromptText.classList.add("hidden");
+      wishCelebration.classList.remove("hidden");
+      requestAnimationFrame(() => wishCelebration.classList.add("is-revealed"));
+      playSoftChime(523.25);
+      setTimeout(() => playSoftChime(659.25), 160);
+      setTimeout(() => playSoftChime(783.99), 320);
+    });
+
+    relightCandleBtn.addEventListener("click", () => {
+      birthdayCandle.classList.remove("is-out");
+      flameHalo.style.opacity = "1";
+      blowCandleBtn.classList.remove("hidden");
+      wishPromptText.classList.remove("hidden");
+      wishCelebration.classList.remove("is-revealed");
+      wishCelebration.classList.add("hidden");
+    });
+
+    // ========================================================================
+    // 6. HYDRATION TOAST & SUBTLE WEB AUDIO CHIMES
+    // ========================================================================
+    const hydrationTrigger = document.getElementById("hydration-trigger");
+    const hydrationToast = document.getElementById("hydration-toast");
+    const hydrationClose = document.getElementById("hydration-close");
+    let toastTimer = null;
+
+    function showHydrationToast() {
+      hydrationToast.classList.remove("translate-y-24", "opacity-0", "pointer-events-none");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideHydrationToast, 6500);
+    }
+
+    function hideHydrationToast() {
+      hydrationToast.classList.add("translate-y-24", "opacity-0", "pointer-events-none");
+    }
+
+    hydrationTrigger.addEventListener("click", () => {
+      showHydrationToast();
+      playSoftChime(659.25);
+    });
+    hydrationClose.addEventListener("click", hideHydrationToast);
+
+    let soundEnabled = false;
+    let audioCtx = null;
+    const soundToggle = document.getElementById("sound-toggle");
+    const soundIconOff = document.getElementById("sound-icon-off");
+    const soundIconOn = document.getElementById("sound-icon-on");
+
+    soundToggle.addEventListener("click", () => {
+      soundEnabled = !soundEnabled;
+      soundIconOff.classList.toggle("hidden", soundEnabled);
+      soundIconOn.classList.toggle("hidden", !soundEnabled);
+      if (soundEnabled) playSoftChime(523.25);
+    });
+
+    function playSoftChime(freq) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.92);
+      } catch {}
+    }
+
+    // ========================================================================
+    // 7. SECRET CURATOR DRAWER (VOUCHERS)
+    // ========================================================================
+    const curatorModal = document.getElementById("curator-modal");
+    const secretTrigger = document.getElementById("curator-secret-trigger");
+    const closeCuratorBtn = document.getElementById("close-curator-btn");
+    const curatorForm = document.getElementById("curator-form");
+    const resetCustomBtn = document.getElementById("reset-custom-data-btn");
+    let tapCount = 0;
+    let tapResetTimer = null;
+
+    function openCurator() {
+      curatorModal.classList.remove("hidden");
+      curatorModal.classList.add("flex");
+    }
+
+    function closeCurator() {
+      curatorModal.classList.add("hidden");
+      curatorModal.classList.remove("flex");
+    }
+
+    secretTrigger.addEventListener("click", () => {
+      tapCount++;
+      clearTimeout(tapResetTimer);
+      tapResetTimer = setTimeout(() => { tapCount = 0; }, 1800);
+      if (tapCount >= 5) {
+        tapCount = 0;
+        openCurator();
+      }
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (e.shiftKey && e.key.toLowerCase() === "e") openCurator();
+      if (e.key === "Escape") closeCurator();
+    });
+
+    closeCuratorBtn.addEventListener("click", closeCurator);
+
+    curatorForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = document.getElementById("curator-title").value.trim();
+      const desc = document.getElementById("curator-desc").value.trim();
+      if (!title || !desc) return;
+
+      const custom = loadCustomData();
+      custom.vouchers = custom.vouchers || [];
+      custom.vouchers.push({
+        code: `VOUCHER // 0${SRAVYA_ARCHIVE.vouchers.length + custom.vouchers.length + 1}`,
+        title,
+        desc,
+        stamp: "ISSUED"
+      });
+      saveCustomData(custom);
+      renderVouchers();
+
+      curatorForm.reset();
+      closeCurator();
+    });
+
+    resetCustomBtn.addEventListener("click", () => {
+      try { localStorage.removeItem(CUSTOM_STORAGE_KEY); } catch {}
+      renderVouchers();
+      closeCurator();
+    });
+
+    // ========================================================================
+    // 8. SCROLL REVEAL OBSERVER
+    // ========================================================================
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal-section").forEach((sec) => observer.observe(sec));
+
+    // ========================================================================
+    // 9. VISUAL GALLERY WITH BIRTHDAY WISHES
+    //    Keep your photos next to index.html and edit the list below
+    //    (src, title, wish). Add or remove entries freely.
+    // ========================================================================
+    const GALLERY = [
+      { src: "1.jpeg", title: "Frame 01 // The Dora Bob Era",
+        wish: "May every haircut decision of yours turn out iconic, exactly like this one." },
+      { src: "2.jpeg", title: "Frame 02 // Dandeli",
+        wish: "Here's to more trips, fewer knee injuries, and zero reasons for Valli to snitch." },
+      { src: "3.jpeg", title: "Frame 03 // Fuel",
+        wish: "Unlimited mutton biryani and a pot kulfi that is entirely, unapologetically yours." },
+      { src: "4.jpeg", title: "Frame 04 // White Coat",
+        wish: "May your postings be short, your patients kind, and your sleep long." },
+      { src: "5.jpeg", title: "Frame 05 // Under the Moon",
+        wish: "May your sky always be full of stars, and may you never feel alone under it." },
+      { src: "6.jpeg", title: "Frame 06 // 21st Orbit",
+        wish: "Happy 21st, Sravya. Rooting for you today and always." }
+    ];
+
+    const galleryGrid = document.getElementById("gallery-grid");
+    const lightbox = document.getElementById("gallery-lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbTitle = document.getElementById("lb-title");
+    const lbWish = document.getElementById("lb-wish");
+    const lbCount = document.getElementById("lb-count");
+    let lbIndex = 0;
+
+    function renderGallery() {
+      if (!galleryGrid) return;
+      galleryGrid.innerHTML = "";
+      const tilts = ["-rotate-1", "rotate-1", "-rotate-[0.5deg]", "rotate-[0.5deg]"];
+
+      GALLERY.forEach((item, idx) => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `stamp-card break-inside-avoid mb-6 w-full text-left rounded-2xl p-3 block ${tilts[idx % tilts.length]}`;
+
+        const frame = document.createElement("div");
+        frame.className = "rounded-xl overflow-hidden bg-obsidian/70 border border-rose/20";
+
+        const img = document.createElement("img");
+        img.src = item.src;
+        img.alt = item.title;
+        img.loading = "lazy";
+        img.className = "w-full h-auto block transition-transform duration-700 hover:scale-[1.03]";
+        img.addEventListener("error", () => {
+          const ph = document.createElement("div");
+          ph.className = "gallery-photo-placeholder aspect-[4/5] flex flex-col items-center justify-center text-center px-4";
+          ph.innerHTML = `<span class="font-mono text-[10px] uppercase tracking-widest text-rose/80">Photo missing</span>
+                          <span class="font-mono text-[10px] text-moonlight/55 mt-1">${item.src}</span>`;
+          img.replaceWith(ph);
+        });
+        frame.appendChild(img);
+
+        const meta = document.createElement("div");
+        meta.className = "gallery-meta pt-3 px-1 pb-1";
+        meta.innerHTML = `
+          <span class="gallery-title font-mono text-[10px] tracking-[0.18em] uppercase text-starlight">${item.title}</span>
+          <p class="gallery-wish font-serif italic text-lg text-parchment/95 leading-snug mt-1.5">${item.wish}</p>`;
+
+        card.appendChild(frame);
+        card.appendChild(meta);
+        card.addEventListener("click", () => openLightbox(idx));
+        galleryGrid.appendChild(card);
+      });
+    }
+
+    function showLightbox(i) {
+      lbIndex = (i + GALLERY.length) % GALLERY.length;
+      const item = GALLERY[lbIndex];
+      lbImg.src = item.src;
+      lbImg.alt = item.title;
+      lbTitle.textContent = item.title;
+      lbWish.textContent = item.wish;
+      lbCount.textContent = `${lbIndex + 1} / ${GALLERY.length}`;
+    }
+
+    function openLightbox(i) {
+      showLightbox(i);
+      lightbox.classList.remove("hidden");
+      lightbox.classList.add("flex", "is-opening");
+      playSoftChime(587.33);
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add("hidden");
+      lightbox.classList.remove("flex", "is-opening");
+    }
+
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => showLightbox(lbIndex - 1));
+    document.getElementById("lb-next").addEventListener("click", () => showLightbox(lbIndex + 1));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+    window.addEventListener("keydown", (e) => {
+      if (lightbox.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") showLightbox(lbIndex - 1);
+      if (e.key === "ArrowRight") showLightbox(lbIndex + 1);
+    });
+
+    // ========================================================================
+    // 10. GENTLE NOCTURNE AMBIENT MUSIC LOOP
+    // ========================================================================
+    let musicPlaying = false;
+    let stepIndex = 0;
+    const nocturneNotes = [293.66, 369.99, 440.0, 554.37, 659.25, 554.37, 440.0, 329.63];
+
+    function playMusicNote(freq) {
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(0.032, now + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.55);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 1.6);
+    }
+
+    function startNocturneMusic() {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      } catch (error) {
+        console.error("Could not initialize the nocturne music.", error);
+        return;
+      }
+
+      const beginPlayback = () => {
+        if (musicPlaying || audioCtx.state !== "running") return;
+        musicPlaying = true;
+        playMusicNote(nocturneNotes[stepIndex % nocturneNotes.length]);
+        stepIndex++;
+        setInterval(() => {
+          playMusicNote(nocturneNotes[stepIndex % nocturneNotes.length]);
+          stepIndex++;
+        }, 950);
+      };
+
+      if (audioCtx.state === "running") {
+        beginPlayback();
+      } else {
+        audioCtx.resume().then(beginPlayback).catch((error) => {
+          if (error.name !== "NotAllowedError") {
+            console.error("Could not start the nocturne music.", error);
+          }
+        });
+      }
+    }
+
+    window.addEventListener("pointerdown", startNocturneMusic);
+    window.addEventListener("keydown", startNocturneMusic);
+    startNocturneMusic();
+
+    // ========================================================================
+    // INITIAL RENDER
+    // ========================================================================
+    renderGallery();
+    renderTerraceStars();
+    renderVouchers();
+  </script>
+
+  <!-- 21 Stars constellation + birthday melody -->
+  <script>
+  (() => {
+    const c = document.getElementById("s21");
+    const x = c.getContext("2d");
+    const hint = document.getElementById("s21-hint");
+    const rawCoords = [
+      [17,30],[21,23],[28,20],[36,21],[41,27],[40,35],[35,42],[28,49],[21,56],[17,70],[29,70],[42,70],
+      [60,29],[66,24],[72,20],[72,32],[72,45],[72,57],[72,70],[61,70],[83,70]
+    ];
+    const p = rawCoords.map(([a, b]) => ({ x: a / 100, y: (b + 3) / 100, on: false }));
+    let n = 0;
+    let autoTimers = [];
+
+    function draw() {
+      const w = c.clientWidth || 320;
+      const d = window.devicePixelRatio || 1;
+      c.width = Math.round(w * d);
+      c.height = Math.round(w * d);
+      x.setTransform(d, 0, 0, d, 0, 0);
+      x.clearRect(0, 0, w, w);
+
+      x.save();
+      x.strokeStyle = "rgba(224, 163, 147, 0.08)";
+      x.lineWidth = 1;
+      [0.28, 0.42].forEach((r) => {
+        x.beginPath();
+        x.arc(w * 0.5, w * 0.5, w * r, 0, Math.PI * 2);
+        x.stroke();
+      });
+      x.restore();
+
+      const strokes = [p.slice(0, 12), p.slice(12, 19), p.slice(19)];
+      strokes.forEach((line) => {
+        for (let i = 1; i < line.length; i++) {
+          if (line[i - 1].on && line[i].on) {
+            x.save();
+            x.beginPath();
+            x.moveTo(line[i - 1].x * w, line[i - 1].y * w);
+            x.lineTo(line[i].x * w, line[i].y * w);
+            x.strokeStyle = n === 21 ? "rgba(40, 194, 184, 0.72)" : "rgba(224, 163, 147, 0.35)";
+            x.lineWidth = n === 21 ? 2 : 1.25;
+            x.shadowColor = "#28C2B8";
+            x.shadowBlur = n === 21 ? 10 : 0;
+            x.stroke();
+            x.restore();
+          }
+        }
+      });
+
+      p.forEach((s) => {
+        const sx = s.x * w;
+        const sy = s.y * w;
+
+        if (s.on) {
+          const grad = x.createRadialGradient(sx, sy, 0, sx, sy, 16);
+          grad.addColorStop(0, "rgba(242, 201, 190, 0.65)");
+          grad.addColorStop(0.45, "rgba(40, 194, 184, 0.25)");
+          grad.addColorStop(1, "rgba(40, 194, 184, 0)");
+          x.fillStyle = grad;
+          x.beginPath();
+          x.arc(sx, sy, 16, 0, Math.PI * 2);
+          x.fill();
+        } else {
+          x.beginPath();
+          x.arc(sx, sy, 6, 0, Math.PI * 2);
+          x.strokeStyle = "rgba(181, 206, 209, 0.16)";
+          x.lineWidth = 1;
+          x.stroke();
+        }
+
+        x.save();
+        x.beginPath();
+        x.arc(sx, sy, s.on ? 4.2 : 2.3, 0, Math.PI * 2);
+        x.fillStyle = s.on ? "#FFFDFB" : "rgba(181, 206, 209, 0.5)";
+        x.shadowColor = s.on ? "#28C2B8" : "transparent";
+        x.shadowBlur = s.on ? 14 : 0;
+        x.fill();
+        x.restore();
+      });
+    }
+
+    function light(s) {
+      if (s.on) return;
+      s.on = true;
+      n++;
+      if (typeof playSoftChime === "function") {
+        playSoftChime(440 + n * 18);
+      }
+      hint.textContent = n < 21
+        ? `${n} / 21 Stars Lit — Keep tracing`
+        : "21 / 21 Lit — Happy 21st, Sravya. The moon has company now.";
+      draw();
+    }
+
+    function touch(e) {
+      const r = c.getBoundingClientRect();
+      const hitRadius = Math.max(22, r.width * 0.065);
+      p.forEach((s) => {
+        if (Math.hypot(e.clientX - r.left - s.x * r.width, e.clientY - r.top - s.y * r.height) < hitRadius) {
+          light(s);
+        }
+      });
+    }
+
+    c.addEventListener("pointerdown", touch);
+    c.addEventListener("pointermove", touch);
+
+    document.getElementById("s21-all").addEventListener("click", () => {
+      autoTimers.forEach(clearTimeout);
+      autoTimers = [];
+      p.filter((s) => !s.on).forEach((s, i) => {
+        autoTimers.push(setTimeout(() => light(s), i * 85));
+      });
+    });
+
+    document.getElementById("s21-reset").addEventListener("click", () => {
+      autoTimers.forEach(clearTimeout);
+      autoTimers = [];
+      p.forEach((s) => { s.on = false; });
+      n = 0;
+      hint.textContent = "0 / 21 Stars Lit — Trace across the sky";
+      draw();
+    });
+
+    new ResizeObserver(draw).observe(c);
+    draw();
+
+    // Birthday melody when the candle is blown out
+    let tuneTimers = [];
+    document.getElementById("blow-candle-btn").addEventListener("click", () => {
+      tuneTimers.forEach(clearTimeout);
+      tuneTimers = [];
+      if (!soundEnabled && typeof soundToggle !== "undefined") {
+        soundToggle.click();
+      }
+      let t = 450;
+      const notes = [
+        [392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],
+        [392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],
+        [392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],
+        [698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]
+      ];
+      notes.forEach(([f, l]) => {
+        tuneTimers.push(setTimeout(() => {
+          if (typeof playSoftChime === "function") playSoftChime(f);
+        }, t));
+        t += l * 400;
+      });
+    });
+
+    document.getElementById("relight-candle-btn").addEventListener("click", () => {
+      tuneTimers.forEach(clearTimeout);
+      tuneTimers = [];
+    });
+  })();
+  </script>
+</body>
+</html>
